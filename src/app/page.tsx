@@ -15,6 +15,8 @@ const personJsonLd = {
   name: "Kiryl Kavalenka",
   alternateName: "kkrll",
   jobTitle: "Product Designer",
+  description:
+    "Product designer at Zing Coach. I write about design and engineering, and make prints and small tools.",
   url: SITE_URL,
   sameAs: Object.values(SOCIAL_LINKS),
   worksFor: {
@@ -34,6 +36,7 @@ export default async function Home() {
 
   return (
     <PageLayout hideNav>
+      <link rel="me" href="https://portfolios.here/kiryl-kavalenka" />
       <script
         type="application/ld+json"
         /** biome-ignore lint/security/noDangerouslySetInnerHtml: static JSON-LD, < escaped */

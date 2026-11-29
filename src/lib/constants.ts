@@ -7,6 +7,7 @@ export const SITE_DESCRIPTION =
 // arrive from it, nobody leaves to it), but all go in the Person JSON-LD
 // `sameAs`, which is what ties them to this site for search engines.
 export const SOCIAL_LINKS = {
+  github: "https://github.com/kkrll",
   linkedin: "https://www.linkedin.com/in/kkrll",
   medium: "https://medium.com/@kkrll",
   twitter: "https://x.com/kkrll_kkrll",
